@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+*,
+*::before,
+*::after {
+
+    box-sizing: border-box;
+}
+
+body {
+
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+    font-family: "Space Grotesk", sans-serif;
+
+}
+
+
+
+
+.container {
+
+    box-shadow: 0 0 8px white;
+    width: 600px;
+    height: 300px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+
+form {
+    color: white;
+}
+
+input {
+
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+
+    padding: 8px;
+    width: 100px;
+    cursor: pointer;
+}
+
+
+.togglePassword1 {
+    position: absolute;
+    margin-top: 120px;
+    margin-left: 420px;
+    color: black;
+    cursor: pointer;
+
+}
+
+.togglePassword2 {
+    position: absolute;
+    margin-top: 120px;
+    margin-left: 420px;
+    color: black;
+    display: none;
+    cursor: pointer;
+}
+
+
+
+
+@media screen and (max-width:700px) {
+
+    .container {
+
+        width: 400px;
+    }
+
+
+
+}
